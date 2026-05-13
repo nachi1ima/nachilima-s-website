@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEATRICE SICHILIMA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <!---->
+            <img src="https://www.kmu.ac.zm/public/web/uploads/logo61b8369d464e1.svg"-->
+            <span>BEATRICE SICHILIMA</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">🏠 Home</a></li>
+            <li><a href="contact.html">👤about</a></li>
+            <li><a href="about.html">📧 Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1><span class="highlight" id="typed-name">BEATRICE SICHILIMA</span></h1>
+                <div class="dynamic-text">
+                    <p id="dynamic-greeting"></p>
+                </div>
+                <p class="tagline">A third year student at kapasa makasa university</p>
+                <p class="description">Passionate about web development, network security and pen testing.</p>
+                <div class="button-group">
+                    <a href="contact.html" class="btn btn-primary">📩 Hire Me</a>
+                    <a href="about.html" class="btn btn-secondary">📄 Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Replace with YOUR profile picture URL -->
+                <img src="https://th.bing.com/th/id/OIP.JBoBvaALYmYmuG5KXoOWqAHaHa?w=160&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Your Profile Picture">
+            </div>
+        </section>
+
+        <section class="quick-stats">
+            <div class="stat-card">
+                <h3>10+</h3>
+                <p>Projects</p>
+            </div>
+            <div class="stat-card">
+                <h3>3+</h3>
+                <p>5 months of Coding</p>
+            </div>
+            <div class="stat-card">
+                <h3>3+</h3>
+                <p>Technologies</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="current-year"></span> Your Name | University Name</p>
+        <div class="social-links">
+            <a href="#">🔗 Email</a>
+            <a href="#">💼 LinkedIn</a>
+            <a href="#">🐦 Twitter</a>
+        </div>
+    </footer>
+
+    <script>
+        // Dynamic greeting based on visitor's time
+        const greetingElement = document.getElementById('dynamic-greeting');
+        const hour = new Date().getHours();
+        let greetingText = '';
+        let emoji = '';
+
+        if (hour < 12) {
+            greetingText = 'Good Morning';
+            emoji = '☀️';
+        } else if (hour < 13) {
+            greetingText = 'Good Afternoon';
+            emoji = '🌤️';
+        } else if (hour < 21) {
+            greetingText = 'Good Evening';
+            emoji = '🌙';
+        } else {
+            greetingText = 'Good Night';
+            emoji = '⭐';
+        }
+
+        if(greetingElement) {
+            greetingElement.innerHTML = `<strong>${greetingText}! ${emoji}</strong> Welcome to my portfolio`;
+        }
+
+        // Dynamic year in footer
+        document.getElementById('current-year').innerHTML = new Date().getFullYear();
+    </script>
+</body>
+</html>
